@@ -7,7 +7,7 @@ I specialize in **Arabic NLP and speech AI**, including speech recognition (STT)
 
 My work also spans data analysis, machine learning and computer vision. I use FastAPI and MLOps tools to deploy models and work with sensor data on IoT devices using edge ML.
 
-### [Résumé](https://github.com/5etam1/5etam1/blob/main/Khetam_Mohamed_AI_Engineer_CVu.pdf) · [LinkedIn](https://www.linkedin.com/in/khetam-almaslany-2197a5300/) · [Email](mailto:khetam.masrany@gmail.com)
+### [Résumé](https://github.com/5etam1/5etam1/blob/main/Khetam_Mohamed_AI_Engineer_CVu.pdf) · [LinkedIn](https://www.linkedin.com/in/khetam-almasrany-2197a5300/) · [Email](mailto:khetam.masrany@gmail.com)
 
 # 🎓 [BASEET · بسيط](https://github.com/nada-gz/Baseet...Grad-Project)
 ### Graduation Project · Nile University

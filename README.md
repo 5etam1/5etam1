@@ -66,6 +66,14 @@ I'm a Computer Science and Artificial Intelligence graduate passionate about bui
 
 ### 🤖 Generative AI & Agentic Systems
 
+**🧩 EscapeMind AI — Adaptive AI-Powered Escape Rooms**
+
+An interactive AI-powered educational escape room that transforms learning materials into adaptive puzzles, personalized challenges, and intelligent tutoring experiences.
+
+**Tools:** Python · Streamlit · Gemini · LangChain · RAG · FAISS
+
+🔗 [Explore Repository](https://github.com/5etam1/EscapeMind-AI)
+
 **Basira — Voice-First Multi-Agent Tutor**
 
 An Arabic voice-first tutoring application focused on interactive learning and multi-agent AI.

@@ -6,9 +6,20 @@ Computer Science & Artificial Intelligence · Nile University, Egypt
 ### [Résumé](https://github.com/5etam1/5etam1/blob/main/Khetam_Mohamed_AI_Engineer_CVu.pdf) · [LinkedIn](https://www.linkedin.com/in/khetam-almaslany-2197a5300/) · [Email](mailto:khetam.masrany@gmail.com)
 
 # 🎓 [BASEET · بسيط](https://github.com/nada-gz/Baseet...Grad-Project)
-### Graduation Project · Nile University | AI R&D and IoT
+### Graduation Project · Nile University
 
-I contributed to both **AI research and Internet of Things (IoT) development** for BASEET. Our platform uses AI agents and biometric sensor data to adapt learning activities for students with special educational needs.
+BASEET adapts learning activities for children on the autism spectrum.
+
+**🏆 2nd place · Nile University’s 21st UGRF · January 2026**
+
+Our team received this award for **Autism Stress Tracking Assistants**, the wearable IoT component of BASEET.
+
+### My contributions
+
+- **Personalized learning** — Built an AI agent system using RAG and LLM fine-tuning to deliver tailored content through a REST API.
+- **Egyptian Arabic speech** — Worked on speech recognition (STT), speech synthesis (TTS) and speech-to-speech interaction.
+- **IoT & edge ML** — Contributed to sensor-based stress detection and adaptive interventions.
+- **AI reporting** — Developed a reporting service for multiple user roles and defined Pydantic schemas to validate data.
 
 ## Arabic NLP & Speech · TTS & STT
 

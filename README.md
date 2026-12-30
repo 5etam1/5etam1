@@ -1,7 +1,9 @@
 # 👋 Khetam Almasrany
 ## AI Engineer | NLP | LLMs | Machine Learning | Data Science
 
-Computer Science & Artificial Intelligence · Nile University, Egypt
+I'm a Computer Science and Artificial Intelligence graduate from Nile University in Egypt. I build **AI tools for learning**, from a tutor that answers questions in Egyptian Arabic to a platform that adapts lessons for children on the autism spectrum.
+
+I also enjoy digging into data, comparing models and turning what I learn into software people can use.
 
 ### [Résumé](https://github.com/5etam1/5etam1/blob/main/Khetam_Mohamed_AI_Engineer_CVu.pdf) · [LinkedIn](https://www.linkedin.com/in/khetam-almaslany-2197a5300/) · [Email](mailto:khetam.masrany@gmail.com)
 

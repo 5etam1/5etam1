@@ -1,5 +1,5 @@
 # 👋 Khetam Almasrany
-## AI Engineer · Generative AI · Speech AI
+## AI Engineer | NLP | LLMs | Machine Learning | Data Science
 
 Computer Science & Artificial Intelligence · Nile University, Egypt
 
@@ -10,7 +10,7 @@ Computer Science & Artificial Intelligence · Nile University, Egypt
 
 I worked on the AI behind **BASEET**, a special education platform that combines AI agents and sensor data to adapt learning activities to students’ needs.
 
-# 🎙️ Arabic Speech AI · TTS & STT
+## Arabic NLP & Speech · TTS & STT
 
 ## [NileTTS](https://github.com/5etam1/nilletts) · Arabic Text-to-Speech
 

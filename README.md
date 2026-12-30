@@ -1,13 +1,16 @@
 # 👋 Khetam Almasrany
-## AI Engineer · Speech AI · Generative AI
-
-### I build Arabic voice applications that turn speech into text (STT) and text into speech (TTS).
+## AI Engineer · Generative AI · Speech AI
 
 Computer Science & Artificial Intelligence · Nile University, Egypt
 
 ### [Résumé](https://github.com/5etam1/5etam1/blob/main/Khetam_Mohamed_AI_Engineer_CVu.pdf) · [LinkedIn](https://www.linkedin.com/in/khetam-almaslany-2197a5300/) · [Email](mailto:khetam.masrany@gmail.com)
 
-# 🎙️ Arabic Speech & Voice AI
+# 🎓 [BASEET · بسيط](https://github.com/nada-gz/Baseet...Grad-Project)
+### Graduation Project · Nile University | AI Research & Development
+
+I worked on the AI behind **BASEET**, a special education platform that combines AI agents and sensor data to adapt learning activities to students’ needs.
+
+# 🎙️ Arabic Speech AI · TTS & STT
 
 ## [NileTTS](https://github.com/5etam1/nilletts) · Arabic Text-to-Speech
 
@@ -20,10 +23,6 @@ Computer Science & Artificial Intelligence · Nile University, Egypt
 **WhisperX** transcribes the question → **Gemini** answers using lecture notes → **F5-TTS** speaks the reply.
 
 # 🧠 Generative AI & Agents
-
-## [BASEET · بسيط](https://github.com/nada-gz/Baseet...Grad-Project) · Graduation Project
-
-### I worked on AI research and development for a special education platform that combines AI agents with sensor data.
 
 ## [EscapeMind AI](https://github.com/5etam1/EscapeMind-AI) · Co-developed with Malak Eissa
 

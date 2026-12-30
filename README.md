@@ -56,6 +56,8 @@ Data preparation, training and hyperparameter tuning on the **master** branch.
 ### Applications
 [Draftspace](https://github.com/5etam1/Draftspace) · [OutfitOn](https://github.com/5etam1/Software-Project) · [Pharmacy Stock Automation](https://github.com/5etam1/Pharmacy-stocking-system-automation)
 
+[InsightEdge — Inference Service](https://github.com/Khetammohamed/inference-service) · FastAPI demo with mock purchase predictions and automated tests via GitHub Actions.
+
 ### Infrastructure and security
 [Cloud Management System](https://github.com/5etam1/cloud_project) · [Password Security Tool](https://github.com/5etam1/password-security-tool/branches)
 

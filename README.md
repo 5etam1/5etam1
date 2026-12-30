@@ -21,6 +21,12 @@ Our team received this award for **Autism Stress Tracking Assistants**, the wear
 - **IoT & edge ML** — Contributed to sensor-based stress detection and adaptive interventions.
 - **AI reporting** — Developed a reporting service for multiple user roles and defined Pydantic schemas to validate data.
 
+## 📝 Research · Bilingual NLP for Handwritten Prescriptions
+
+**🥇 1st place · Nile University’s 21st UGRF · January 2026**
+
+Our team developed a bilingual NLP system to analyze images of handwritten prescriptions. It achieved an **F1 score of 96.48%**.
+
 ## Arabic NLP & Speech · TTS & STT
 
 ## [NileTTS](https://github.com/5etam1/nilletts) · Arabic Text-to-Speech

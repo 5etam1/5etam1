@@ -33,7 +33,7 @@ Our team developed a bilingual NLP system to analyze images of handwritten presc
 
 ### My FastAPI app uses XTTS to read Arabic text aloud in the voice of a reference recording. It returns a 24 kHz WAV file.
 
-## [Basira · بصيرة](https://github.com/zeinaaahmedd/Voice-First-Multi-Agent-Tutor) · Speech-to-Text & Voice Tutoring
+## [Basira · بصيرة](https://github.com/5etam1/Voice-First-Multi-Agent-Tutor) · Voice-First Multi-Agent Tutor
 
 ### Ask a question aloud and hear the answer in Egyptian Arabic.
 
@@ -66,6 +66,9 @@ Our team cleaned 10,000 transactions and identified three spending patterns with
 ### [ML Pipeline with DVC](https://github.com/5etam1/mlops22)
 Data preparation, training and hyperparameter tuning on the **master** branch.
 
+### [InsightEdge — Inference Service](https://github.com/Khetammohamed/inference-service)
+FastAPI demo with mock purchase predictions and automated tests via GitHub Actions.
+
 <details>
 <summary><strong>More projects · AI agents, software and cloud</strong></summary>
 
@@ -74,8 +77,6 @@ Data preparation, training and hyperparameter tuning on the **master** branch.
 
 ### Applications
 [Draftspace](https://github.com/5etam1/Draftspace) · [OutfitOn](https://github.com/5etam1/Software-Project) · [Pharmacy Stock Automation](https://github.com/5etam1/Pharmacy-stocking-system-automation)
-
-[InsightEdge — Inference Service](https://github.com/Khetammohamed/inference-service) · FastAPI demo with mock purchase predictions and automated tests via GitHub Actions.
 
 ### Infrastructure and security
 [Cloud Management System](https://github.com/5etam1/cloud_project) · [Password Security Tool](https://github.com/5etam1/password-security-tool/branches)

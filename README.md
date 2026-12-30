@@ -6,9 +6,9 @@ Computer Science & Artificial Intelligence · Nile University, Egypt
 ### [Résumé](https://github.com/5etam1/5etam1/blob/main/Khetam_Mohamed_AI_Engineer_CVu.pdf) · [LinkedIn](https://www.linkedin.com/in/khetam-almaslany-2197a5300/) · [Email](mailto:khetam.masrany@gmail.com)
 
 # 🎓 [BASEET · بسيط](https://github.com/nada-gz/Baseet...Grad-Project)
-### Graduation Project · Nile University | AI Research & Development
+### Graduation Project · Nile University | AI R&D and IoT
 
-I worked on the AI behind **BASEET**, a special education platform that combines AI agents and sensor data to adapt learning activities to students’ needs.
+I contributed to both **AI research and Internet of Things (IoT) development** for BASEET. Our platform uses AI agents and biometric sensor data to adapt learning activities for students with special educational needs.
 
 ## Arabic NLP & Speech · TTS & STT
 

@@ -1,14 +1,54 @@
-# Hi, I'm Khetam Almasrany 👋
+# 👋 Hi, I'm Khetam Almasrany
 
-**Data Analysis · Machine Learning · AI Engineering · Software Development**
+**AI Engineer | Generative AI | Machine Learning | Data Science**
 
-I'm a Computer Science and Artificial Intelligence graduate from Nile University, Egypt. My projects range from analyzing café sales and predicting customer churn to building Arabic voice tutors and web applications.
+🎓 Computer Science & Artificial Intelligence graduate · Nile University, Egypt
 
 [Résumé](https://github.com/5etam1/5etam1/blob/main/Khetam_Mohamed_AI_Engineer_CVu.pdf) · [LinkedIn](https://www.linkedin.com/in/khetam-almaslany-2197a5300/) · [Email](mailto:khetam.masrany@gmail.com)
 
-[Data & ML](#data-analysis-and-machine-learning) · [AI & speech](#ai-agents-and-speech) · [Computer vision](#computer-vision) · [Software & cloud](#software-and-cloud)
+## 👩🏻‍💻 About Me
 
-## Data analysis and machine learning
+I build AI applications that help people learn. My main interests are **AI agents, retrieval and Arabic speech**. In my projects, students can ask questions in Egyptian Arabic, explore lecture notes through puzzles and get feedback as they learn.
+
+I also work with the data behind these systems. I clean datasets, compare models and evaluate the answers they produce. My analytics projects explore questions such as which customers are likely to leave and how missing data affects sales reports.
+
+## 🛠️ Technical Skills
+
+| Area | Tools and methods |
+| --- | --- |
+| 🤖 Generative AI | LangChain, LangGraph, RAG, FAISS, multi-agent systems |
+| 🎙️ Language and speech | Arabic NLP, speech recognition, speech synthesis |
+| 🧠 Machine learning | scikit-learn, PyTorch, TensorFlow, computer vision |
+| 📊 Data analysis | Python, SQL, pandas, NumPy, Jupyter, visualization, clustering |
+| ⚙️ Engineering and MLOps | FastAPI, Git, Docker, DVC, MLflow |
+
+## 🌟 Featured Projects
+
+### [BASEET · بسيط](https://github.com/nada-gz/Baseet...Grad-Project)
+
+**AI Research & Development** · Graduation project · Adaptive education
+
+Our team combined AI agents and sensor data to support adaptive learning in special education. Students, teachers, parents and supervisors each have a dashboard tailored to their role.
+
+### [EscapeMind AI](https://github.com/5etam1/EscapeMind-AI)
+
+**Co-developer with Malak Eissa** · Generative AI & retrieval-augmented generation (RAG)
+
+We turned course materials into escape rooms. Learners solve puzzles, ask for hints and receive a personalized report. The tutor retrieves relevant passages from lecture notes to ground its answers.
+
+In a small retrieval check, **4 of 5 questions** returned at least one useful passage among the top four results. Across all 20 retrieved passages, 9 were relevant.
+
+[See the evaluation](https://github.com/5etam1/EscapeMind-AI#evaluation) · Python · Streamlit · Gemini · LangChain · FAISS
+
+### [Basira · بصيرة](https://github.com/zeinaaahmedd/Voice-First-Multi-Agent-Tutor)
+
+**Multi-agent tutoring** · Arabic speech AI
+
+Students ask a question aloud and hear the answer in Egyptian Arabic. The tutor uses lecture materials to answer questions and can also generate summaries and quizzes.
+
+LangGraph · WhisperX · Gemini · Qwen · F5-TTS
+
+## 📊 Data Science & Analytics
 
 ### [Café Sales Analysis](https://github.com/5etam1/Big_data_Assignmnet1)
 
@@ -31,29 +71,16 @@ Which customers are likely to leave? This project compares logistic regression, 
 
 A reproducible machine learning workflow covering preprocessing, model training and hyperparameter tuning. The pipeline files are on the **master** branch.
 
-## AI agents and speech
+## 🧠 Deep Learning & Computer Vision
 
-### [BASEET · بسيط](https://github.com/nada-gz/Baseet...Grad-Project)
+| Project | Focus |
+| --- | --- |
+| [Video Super-Resolution](https://github.com/5etam1/Super_Resolution_GANS) | Using ESRGAN and neighboring frames to enhance low-resolution video |
+| [Breast Ultrasound Analysis](https://github.com/bubbup/Breast-cancer-detection-many-approaches) | Exploring deep learning models for image classification and segmentation |
 
-**Graduation project · AI research and development**
+## 💻 Other Engineering Projects
 
-Our team combined AI agents and sensor data to support adaptive learning in special education. Students, teachers, parents and supervisors each have a dashboard tailored to their role.
-
-### [EscapeMind AI](https://github.com/5etam1/EscapeMind-AI)
-
-**Co-developer with Malak Eissa**
-
-We turned course materials into escape rooms. Learners solve puzzles, ask for hints and receive a personalized report. The tutor retrieves relevant passages from lecture notes to ground its answers.
-
-In a small retrieval check, **4 of 5 questions** returned at least one useful passage among the top four results. Across all 20 retrieved passages, 9 were relevant.
-
-[See the evaluation](https://github.com/5etam1/EscapeMind-AI#evaluation) · Python · Streamlit · Gemini · LangChain · FAISS
-
-### [Basira · بصيرة](https://github.com/zeinaaahmedd/Voice-First-Multi-Agent-Tutor)
-
-Students ask a question aloud and hear the answer in Egyptian Arabic. The tutor uses lecture materials to answer questions and can also generate summaries and quizzes.
-
-LangGraph · WhisperX · Gemini · Qwen · F5-TTS
+### AI agents and speech
 
 | Project | Focus |
 | --- | --- |
@@ -62,14 +89,7 @@ LangGraph · WhisperX · Gemini · Qwen · F5-TTS
 | [Agentic RA](https://github.com/5etam1/Agentic_RA) | CrewAI and Gemini project for the Nile University Agentic AI conference |
 | [Local LLM App](https://github.com/5etam1/lab5mlops) | Connecting a Gradio interface and FastAPI to Ollama for local text generation |
 
-## Computer vision
-
-| Project | Focus |
-| --- | --- |
-| [Video Super-Resolution](https://github.com/5etam1/Super_Resolution_GANS) | Using ESRGAN and neighboring frames to enhance low-resolution video |
-| [Breast Ultrasound Analysis](https://github.com/bubbup/Breast-cancer-detection-many-approaches) | Exploring deep learning models for image classification and segmentation |
-
-## Software and cloud
+### Applications, cloud and security
 
 | Project | Focus |
 | --- | --- |
@@ -79,9 +99,6 @@ LangGraph · WhisperX · Gemini · Qwen · F5-TTS
 | [Cloud Management System](https://github.com/5etam1/cloud_project) | Managing virtual machines and containers with QEMU and Docker |
 | [Password Security Tool](https://github.com/5etam1/password-security-tool/branches) | Development branches for password strength feedback and security reports |
 
-## Skills and tools
+## 🤝 Connect With Me
 
-- **Data analysis** · SQL, Python, pandas, NumPy, Jupyter, data cleaning, visualization and clustering
-- **Machine learning** · scikit-learn, PyTorch, TensorFlow, model evaluation
-- **Language and speech** · Arabic NLP, speech recognition, speech synthesis, RAG, LangChain, LangGraph
-- **Software and MLOps** · FastAPI, Git, Docker, DVC, MLflow
+[Résumé](https://github.com/5etam1/5etam1/blob/main/Khetam_Mohamed_AI_Engineer_CVu.pdf) · [LinkedIn](https://www.linkedin.com/in/khetam-almaslany-2197a5300/) · [Email](mailto:khetam.masrany@gmail.com)

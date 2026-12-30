@@ -47,22 +47,24 @@ Our team developed a bilingual NLP system to analyze images of handwritten presc
 
 LangChain · FAISS · Gemini · Streamlit · [See the evaluation](https://github.com/5etam1/EscapeMind-AI#evaluation)
 
+# 👁️ Computer Vision
+
+### [Video Super-Resolution with GANs](https://github.com/5etam1/Super_Resolution_GANS)
+
+### [Breast Cancer Detection & Ultrasound Analysis](https://github.com/5etam1/Breast-cancer-detection-many-approaches)
+
 # 📊 Data Science & Machine Learning
+
+### [Telco Customer Churn Prediction](https://github.com/5etam1/Churn-analysis-)
+Compared logistic regression, a decision tree and a neural network. [Model evaluation plots](https://github.com/5etam1/Churn-analysis-/tree/data_eng/plots)
 
 ### [Café Sales Analysis](https://github.com/5etam1/Big_data_Assignmnet1)
 Our team cleaned 10,000 transactions and identified three spending patterns with K-Means. Payment methods were missing for 31.7% of analyzed transactions.
 
 [Notebook](https://github.com/5etam1/Big_data_Assignmnet1/blob/main/data.ipynb) · [Top products](https://github.com/5etam1/Big_data_Assignmnet1/blob/main/insight1.txt) · [Payment breakdown](https://github.com/5etam1/Big_data_Assignmnet1/blob/main/insight2.txt) · [Revenue by location](https://github.com/5etam1/Big_data_Assignmnet1/blob/main/insight3.txt)
 
-### [Telco Customer Churn Prediction](https://github.com/5etam1/Churn-analysis-)
-Compared logistic regression, a decision tree and a neural network. [Model evaluation plots](https://github.com/5etam1/Churn-analysis-/tree/data_eng/plots)
-
 ### [ML Pipeline with DVC](https://github.com/5etam1/mlops22)
 Data preparation, training and hyperparameter tuning on the **master** branch.
-
-## 👁️ Computer Vision
-
-### [Breast Ultrasound Analysis](https://github.com/bubbup/Breast-cancer-detection-many-approaches) · [Video Super-Resolution](https://github.com/5etam1/Super_Resolution_GANS)
 
 <details>
 <summary><strong>More projects · AI agents, software and cloud</strong></summary>

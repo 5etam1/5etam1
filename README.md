@@ -70,16 +70,9 @@ Data preparation, training and hyperparameter tuning on the **master** branch.
 FastAPI demo with mock purchase predictions and automated tests via GitHub Actions.
 
 <details>
-<summary><strong>More projects · AI agents, software and cloud</strong></summary>
+<summary><strong>More AI projects</strong></summary>
 
-### AI agents
 [Multi-Agent System](https://github.com/5etam1/multi-agent-system) · [Agentic RA](https://github.com/5etam1/Agentic_RA) · [Local LLM App](https://github.com/5etam1/lab5mlops)
-
-### Applications
-[Draftspace](https://github.com/5etam1/Draftspace) · [OutfitOn](https://github.com/5etam1/Software-Project) · [Pharmacy Stock Automation](https://github.com/5etam1/Pharmacy-stocking-system-automation)
-
-### Infrastructure and security
-[Cloud Management System](https://github.com/5etam1/cloud_project) · [Password Security Tool](https://github.com/5etam1/password-security-tool/branches)
 
 </details>
 
@@ -90,3 +83,14 @@ FastAPI demo with mock purchase predictions and automated tests via GitHub Actio
 **Data & ML** · SQL, pandas, NumPy, scikit-learn, TensorFlow, MLflow
 
 **Development** · FastAPI, Git, Docker, DVC
+
+# 💻 Other Software Projects
+
+## [OutfitOn](https://github.com/5etam1/Software-Project) · Mobile E-Commerce
+
+Our team built a clothing store with **Flutter, Dart and Django REST Framework**. Shoppers can filter products, save favorites, manage their cart and track orders. Store admins can update inventory and view analytics.
+
+- **[Draftspace](https://github.com/5etam1/Draftspace)** — A document editor built with React, Tiptap, FastAPI and SQLite.
+- **[Pharmacy Stock Automation](https://github.com/5etam1/Pharmacy-stocking-system-automation)** — Python tools for managing pharmacy inventory.
+- **[Cloud Management System](https://github.com/5etam1/cloud_project)** — An interface for managing QEMU virtual machines and Docker containers.
+- **[Password Security Tool](https://github.com/5etam1/password-security-tool/branches)** — Password strength feedback and security reports.
